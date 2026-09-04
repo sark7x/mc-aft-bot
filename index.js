@@ -13,11 +13,11 @@ app.listen(PORT, () => console.log(`Web portal listening on port ${PORT}`));
 
 function createBot() {
   const bot = mineflayer.createBot({
-    host: '163.5.201.5',         // Your server IP
-    port: 14762,                 // Your server port
-    username: 'AFKBot247',       // Bot name
-    version: '1.20.4',           // Your exact server version
-    auth: 'offline'              // Cracked mode
+    host: 'fortunesmpseason3.mcsh.io', // Your new server domain
+    port: 25565,                       // Default Minecraft port for domain addresses
+    username: 'FortuneSMP',            // Your new bot name
+    version: false,                    // Changed to false so Mineflayer auto-detects the 26.2 server version
+    auth: 'offline'                    // Cracked mode
   });
 
   bot.on('spawn', () => {
